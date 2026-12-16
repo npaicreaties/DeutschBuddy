@@ -1,3 +1,11 @@
+# DeutschBuddy Nieuwseditie
+
+Deze versie focust volledig op vijf Duitse ochtendnieuwsberichten op A1-niveau. Microfoon, spraakherkenning, gesprekken en losse lesquiz zijn verwijderd. Elk nieuwsbericht heeft een Nederlandse vertaling, drie woorden, quiz en bronlink.
+
+**Publicatie:** vervang in je bestaande GitHub-repository het bestand `index.html` door de nieuwe versie. Behoud `update_news.py`, `data/daily-news.json` en `.github/workflows/morning-news.yml`.
+
+**Belangrijk:** De app wordt niet vanzelf actueel door alleen het HTML-bestand te uploaden. Voor automatische updates moet de GitHub Actions-workflow draaien met een `OPENAI_API_KEY` als repository secret. Zonder deze configuratie toont de app een duidelijke melding. De workflow kiest alleen echte berichten van dezelfde kalenderdag en publiceert pas bij vijf geschikte berichten. GitHub Actions kan later dan gepland starten. API-gebruik kan kosten veroorzaken.
+
 # DeutschBuddy: dagelijks Duits ochtendnieuws
 
 Dit is een werkend **deploybaar project**, maar automatische updates beginnen pas na publicatie en configuratie. Er zijn geen voorbeeldnieuwsberichten als actuele berichten verzonnen.
